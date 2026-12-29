@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "bedrock-fps-hud",
+  "version": "1.4.3",
+  "name": "Bedrock FPS HUD",
+  "description": "Shows Bedrock players joining through Geyser their real FPS in the top left. Needs the Bedrock FPS HUD resource pack, and Enable Client Diagnostics turned on in the player's Creator settings.",
+  "authors": [
+    "Yousef"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "yousef.fpshud.BedrockFpsHud"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.4",
+    "geyser-fabric": "*",
+    "bedrock-hud-share": ">=1.2.0"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/bedrock-hud-share-1.2.0.jar"
+    }
+  ]
+}
