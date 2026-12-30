@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "bedrock-fps-hud",
-  "version": "1.4.3",
+  "version": "1.5.0",
   "name": "Bedrock FPS HUD",
-  "description": "Shows Bedrock players joining through Geyser their real FPS in the top left. Needs the Bedrock FPS HUD resource pack, and Enable Client Diagnostics turned on in the player's Creator settings.",
+  "description": "Shows Bedrock players joining through Geyser their real FPS in the top left. Needs Enable Client Diagnostics turned on in the player's Creator settings.",
   "authors": [
     "Yousef"
   ],

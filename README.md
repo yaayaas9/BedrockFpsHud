@@ -5,8 +5,11 @@ Shows Bedrock players their real FPS, average and lows. The game only reports th
 ## Install
 
 1. Put the jar from [Releases](../../releases) into the server's `mods` folder, next to Fabric API and Geyser-Fabric.
-2. Put the `.mcpack` into `config/Geyser-Fabric/packs`.
-3. Restart the server.
+2. Restart the server.
+
+There is no `.mcpack` to install since 1.5.0: the resource pack for Bedrock players is inside the jar. If you update from an older version, you can delete `Bedrock_FPS_HUD.mcpack` from `config/Geyser-Fabric/packs`.
+
+The older releases, up to 1.4.3, are still there. They need the `.mcpack` that comes with them.
 
 Made for Minecraft 26.4.1.
 
@@ -19,7 +22,7 @@ Made for Minecraft 26.4.1.
 
 Needs Java 25. Put a Geyser-Fabric jar into `libs`, then run `./gradlew build`. The mod ends up in `build/libs`.
 
-`pack` is the resource pack. To make the `.mcpack`, zip what is inside that folder. The scripts in `tools` generated it. They read Minecraft's own files and have fixed paths in them, so they need changing before they run anywhere else.
+`pack` is the resource pack, and the build puts it into the mod. The scripts in `tools` generated it. They read Minecraft's own files and have fixed paths in them, so they need changing before they run anywhere else.
 
 ## License
 

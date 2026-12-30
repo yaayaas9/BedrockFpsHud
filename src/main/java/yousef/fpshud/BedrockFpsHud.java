@@ -48,6 +48,7 @@ public final class BedrockFpsHud implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        BedrockPack.register(LOG);
         CommandRegistrationCallback.EVENT.register((dispatcher, registries, environment) -> dispatcher.register(
             Commands.literal("fpshud")
                 .executes(context -> set(context, !choice(context.getSource().getPlayerOrException().getUUID()).on()))
