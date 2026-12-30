@@ -2,6 +2,8 @@
 
 Shows Bedrock players their real FPS, average and lows. The game only reports these with "Enable Client Diagnostics" turned on in its Creator settings.
 
+![The FPS line, with average and lows](screenshots/fps-hud.png)
+
 ## Install
 
 1. Put the jar from [Releases](../../releases) into the server's `mods` folder, next to Fabric API and Geyser-Fabric.
